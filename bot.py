@@ -4,6 +4,8 @@ import logging
 from pyrogram import Client
 from dotenv import load_dotenv
 
+from handlers.commands import register_commands
+
 
 # ─────────────────────────────────────
 # ENVIRONMENT
@@ -48,6 +50,11 @@ app = Client(
     api_hash=API_HASH,
     bot_token=BOT_TOKEN,
 )
+
+
+
+
+register_commands(app)
 
 
 # ─────────────────────────────────────
